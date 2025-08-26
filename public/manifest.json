@@ -1,0 +1,30 @@
+{
+  "name": "Generador de Recibos de Caja Menor",
+  "short_name": "Recibos Caja Menor",
+  "description": "Genera recibos de caja menor profesionales con plantillas gratuitas. Herramienta online para comprobantes de gastos y documentos contables.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EBF8FF",
+  "theme_color": "#3B82F6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["business", "productivity", "utilities"],
+  "lang": "es-ES",
+  "dir": "ltr"
+}

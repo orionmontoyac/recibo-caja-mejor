@@ -1,0 +1,238 @@
+---
+// ReceiptForm Component
+---
+
+<div class="bg-white rounded-2xl shadow-xl p-6 md:p-8">
+    <h1 class="text-2xl md:text-3xl font-semibold text-green-600 text-center mb-6 md:mb-8">
+        Generador de Recibo de Caja Menor
+    </h1>
+    
+    <form id="receiptForm" class="space-y-4 md:space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6" style="gap: 1rem;">
+            <div class="space-y-2">
+                <label for="receiptNumber" class="block text-sm font-semibold text-gray-700">
+                    Número de Recibo:
+                </label>
+                <input 
+                    type="number" 
+                    id="receiptNumber" 
+                    name="receiptNumber" 
+                    placeholder="003" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+            </div>
+
+            <div class="space-y-2">
+                <label for="amount" class="block text-sm font-semibold text-gray-700">
+                    Monto:
+                </label>
+                <input 
+                    type="number" 
+                    id="amount" 
+                    name="amount" 
+                    step="0.01" 
+                    placeholder="70000" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6" style="gap: 1rem;">
+            <div class="space-y-2">
+                <label for="currency" class="block text-sm font-semibold text-gray-700">
+                    Tipo de Moneda:
+                </label>
+                <select 
+                    id="currency" 
+                    name="currency" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+                    <option value="COP" selected>COP - Peso Colombiano</option>
+                    <option value="USD">USD - Dólar Estadounidense</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="GBP">GBP - Libra Esterlina</option>
+                    <option value="MXN">MXN - Peso Mexicano</option>
+                    <option value="ARS">ARS - Peso Argentino</option>
+                    <option value="CLP">CLP - Peso Chileno</option>
+                    <option value="PEN">PEN - Sol Peruano</option>
+                    <option value="UYU">UYU - Peso Uruguayo</option>
+                    <option value="BRL">BRL - Real Brasileño</option>
+                    <option value="CAD">CAD - Dólar Canadiense</option>
+                    <option value="JPY">JPY - Yen Japonés</option>
+                    <option value="CNY">CNY - Yuan Chino</option>
+                    <option value="KRW">KRW - Won Surcoreano</option>
+                    <option value="INR">INR - Rupia India</option>
+                    <option value="AUD">AUD - Dólar Australiano</option>
+                    <option value="CHF">CHF - Franco Suizo</option>
+                    <option value="SEK">SEK - Corona Sueca</option>
+                    <option value="NOK">NOK - Corona Noruega</option>
+                    <option value="DKK">DKK - Corona Danesa</option>
+                </select>
+            </div>
+
+            <div class="space-y-2">
+                <label for="city" class="block text-sm font-semibold text-gray-700">
+                    Ciudad:
+                </label>
+                <input 
+                    type="text" 
+                    id="city" 
+                    name="city" 
+                    placeholder="Urrao" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+            </div>
+        </div>
+
+        <div class="space-y-2">
+            <label for="date" class="block text-sm font-semibold text-gray-700">
+                Fecha:
+            </label>
+            <input 
+                type="date" 
+                id="date" 
+                name="date" 
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+            >
+        </div>
+
+        <div class="space-y-2">
+            <label for="paidTo" class="block text-sm font-semibold text-gray-700">
+                Pagado a:
+            </label>
+            <input 
+                type="text" 
+                id="paidTo" 
+                name="paidTo" 
+                placeholder="La Serrana Alojamiento Rural" 
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+            >
+        </div>
+
+        <div class="space-y-2">
+            <label for="concept" class="block text-sm font-semibold text-gray-700">
+                Concepto:
+            </label>
+            <textarea 
+                id="concept" 
+                name="concept" 
+                rows="4" 
+                placeholder="Alojamiento la noche del 21 de Agosto. Caja de compensación Comfenalco. nit: 8909008926" 
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none resize-none"
+            >Alojamiento la noche del 21 de Agosto. Caja de compensación Comfenalco. nit: 8909008926</textarea>
+        </div>
+
+        <div class="space-y-2">
+            <label for="amountInWords" class="block text-sm font-semibold text-gray-700">
+                La suma de (en letras):
+            </label>
+            <input 
+                type="text" 
+                id="amountInWords" 
+                name="amountInWords" 
+                placeholder="Setenta mil pesos COP" 
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+            >
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6" style="gap: 1rem;">
+            <div class="space-y-2">
+                <label for="code" class="block text-sm font-semibold text-gray-700">
+                    Código:
+                </label>
+                <input 
+                    type="text" 
+                    id="code" 
+                    name="code" 
+                    placeholder="Código"
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+            </div>
+            <div class="space-y-2">
+                <label for="approved" class="block text-sm font-semibold text-gray-700">
+                    Aprobado:
+                </label>
+                <input 
+                    type="text" 
+                    id="approved" 
+                    name="approved" 
+                    placeholder="Aprobado por"
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6" style="gap: 1rem;">
+            <div class="space-y-2">
+                <label for="signature" class="block text-sm font-semibold text-gray-700">
+                    Firma y Sello:
+                </label>
+                <input 
+                    type="text" 
+                    id="signature" 
+                    name="signature" 
+                    placeholder="Ana M Correa Padierna" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+            </div>
+            <div class="space-y-2">
+                <label for="idNumber" class="block text-sm font-semibold text-gray-700">
+                    Número de Identificación:
+                </label>
+                <input 
+                    type="text" 
+                    id="idNumber" 
+                    name="idNumber" 
+                    placeholder="43342536" 
+                    required
+                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg text-sm transition-all duration-300 bg-gray-50 focus:border-green-500 focus:bg-white focus:ring-4 focus:ring-green-100 focus:outline-none"
+                >
+            </div>
+        </div>
+
+        <div class="space-y-2">
+            <label class="block text-sm font-semibold text-gray-700 mb-3">
+                Tipo de Identificación:
+            </label>
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <input 
+                        type="radio" 
+                        id="ccType" 
+                        name="idType" 
+                        value="CC" 
+                        checked
+                        class="w-4 h-4 text-green-500 border-gray-300 focus:ring-green-500"
+                    >
+                    <label for="ccType" class="text-sm text-gray-700">C.C. (Cédula de Ciudadanía)</label>
+                </div>
+                <div class="flex items-center gap-2">
+                    <input 
+                        type="radio" 
+                        id="nitType" 
+                        name="idType" 
+                        value="NIT" 
+                        class="w-4 h-4 text-green-500 border-gray-300 focus:ring-green-500"
+                    >
+                    <label for="nitType" class="text-sm text-gray-700">NIT (Número de Identificación Tributaria)</label>
+                </div>
+            </div>
+        </div>
+
+        <button 
+            type="submit" 
+            class="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-4 px-6 rounded-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg focus:ring-4 focus:ring-green-200 focus:outline-none mt-6 md:mt-8"
+        >
+            Generar Imagen del Recibo
+        </button>
+    </form>
+</div>

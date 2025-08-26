@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ReceiptForm from '../components/ReceiptForm.astro';
+import ReceiptPreview from '../components/ReceiptPreview.astro';
+---
+
+<Layout title="Generador de Recibo de Caja Menor">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-start">
+        <ReceiptForm />
+        <ReceiptPreview />
+    </div>
+</Layout>
+
+<script src="../scripts/receiptUtils.ts"></script>

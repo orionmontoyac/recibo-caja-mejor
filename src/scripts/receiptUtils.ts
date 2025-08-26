@@ -82,15 +82,15 @@ export class ReceiptGenerator {
         this.updatePreviewField('previewCurrency', currency, 'COP');
         this.updatePreviewField('previewCity', formData.get('city') as string, 'Urrao');
         this.updatePreviewField('previewPaidTo', formData.get('paidTo') as string, 'La Serrana Alojamiento Rural');
-        this.updatePreviewField('previewConcept', formData.get('concept') as string, 'Alojamiento la noche del 21 de Agosto. Caja de compensación Comfenalco. nit: 8909008926');
+        this.updatePreviewField('previewConcept', formData.get('concept') as string, 'Alojamiento la noche del 21 de Agosto para 2 personas de la empresa Trasportes S.A.S.');
         
         // Handle amount in words with currency
         const amountInWords = formData.get('amountInWords') as string;
         const amountWordsWithCurrency = amountInWords ? `${amountInWords} ${currency}` : `Setenta mil pesos ${currency}`;
         this.updatePreviewField('previewAmountWords', amountWordsWithCurrency, `Setenta mil pesos ${currency}`);
         
-        this.updatePreviewField('previewSignature', formData.get('signature') as string, 'Ana M Correa Padierna');
-        this.updatePreviewField('previewIdNumber', formData.get('idNumber') as string, '43342536');
+        this.updatePreviewField('previewSignature', formData.get('signature') as string, 'Sergio A. Correa');
+        this.updatePreviewField('previewIdNumber', formData.get('idNumber') as string, '21112');
         
         // Handle identification type selection
         this.updateIdentificationType(formData.get('idType') as string);
